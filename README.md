@@ -9,6 +9,7 @@ Quadricóptero (~100 g), com ESP32-S3, MPU-6050 e 4 ESCs em PWM de 500 Hz, pilot
 | `ferramentas/sintonia.py` | Console no PC: log CSV, gráfico ao vivo, análise do voo com sugestões |
 | `ferramentas/fusion_props/` | Script do Fusion que exporta massa, CG e inércia do modelo 3D |
 | `legado/` | Versões originais, só para comparação |
+| `MATERIAIS.md` | Lista de materiais do drone e do controle |
 
 ## Compilar e gravar
 
